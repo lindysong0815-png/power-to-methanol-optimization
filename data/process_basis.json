@@ -1,0 +1,38 @@
+
+{
+    "project": "Power-to-Methanol Research Demo",
+    "revision": "Rev01",
+    "process": {
+        "methanol_kg_h": 859.929832,
+        "methanol_purity_wt": 0.998598,
+        "hydrogen_kg_h": 187.5,
+        "co2_kg_h": 1375,
+        "operating_hours_y": 8000
+    },
+    "electrolyzer": {
+        "specific_energy_kwh_kg": 52,
+        "maximum_power_mw": 15
+    },
+    "storage": {
+        "capacity_kg": 1000,
+        "initial_inventory_kg": 500,
+        "final_inventory_kg": 500
+    },
+    "heat_integration": {
+        "dt_min_c": 10,
+        "gross_heating_kw": 1728.158,
+        "gross_cooling_kw": 2558.834,
+        "minimum_heating_kw": 102.24,
+        "minimum_cooling_kw": 932.92,
+        "heat_recovery_kw": 1625.92
+    },
+    "economics": {
+        "reference_capex_eur": 50000000,
+        "fixed_opex_eur_y": 1500000,
+        "co2_price_eur_t": 70,
+        "heating_price_eur_mwh": 40,
+        "cooling_price_eur_mwh": 5,
+        "discount_rate": 0.08,
+        "project_lifetime_y": 20
+    }
+}

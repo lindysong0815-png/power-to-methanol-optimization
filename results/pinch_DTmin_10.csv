@@ -1,0 +1,11 @@
+,Scope,Zone Type,Integration Type,Target Method,Period ID,Hot Utility Target,Cold Utility Target,Heat Recovery,Hot Pinch,Cold Pinch,Hot Utilities,Cold Utilities,DTmin_C
+0,P2M_DTmin_10,Site,Process,Heat Exchange,0,102.24 kW,932.92 kW,1625.92 kW,104.78 degC,104.78 degC,HU: 102.24 kW,CU: 932.92 kW,10
+1,P2M_DTmin_10,Site,Utility,Heat Exchange,0,102.24 kW,932.92 kW,1625.92 kW,259.99 degC,30.01 degC,HU: 102.24 kW,CU: 932.92 kW,10
+2,P2M_DTmin_10/Process,Process Zone,Process,Heat Exchange,0,102.24 kW,932.92 kW,1625.92 kW,104.78 degC,104.78 degC,HU: 102.24 kW,CU: 932.92 kW,10
+3,P2M_DTmin_10/Process,Process Zone,Utility,Heat Exchange,0,1728.16 kW,2558.83 kW,0.00 kW,259.99 degC,30.01 degC,HU: 1728.16 kW,CU: 2558.83 kW,10
+4,P2M_DTmin_10/Process/O1,Unit Operation,Process,Heat Exchange,0,840.90 kW,0.00 kW,0.00 kW,21.51 degC,21.51 degC,HU: 840.90 kW,CU: 0.00 kW,10
+5,P2M_DTmin_10/Process/O2,Unit Operation,Process,Heat Exchange,0,0.00 kW,466.15 kW,0.00 kW,245.00 degC,245.00 degC,HU: 0.00 kW,CU: 466.15 kW,10
+6,P2M_DTmin_10/Process/O3,Unit Operation,Process,Heat Exchange,0,0.00 kW,805.09 kW,0.00 kW,55.63 degC,55.63 degC,HU: 0.00 kW,CU: 805.09 kW,10
+7,P2M_DTmin_10/Process/O4,Unit Operation,Process,Heat Exchange,0,887.13 kW,0.00 kW,0.00 kW,104.78 degC,104.78 degC,HU: 887.13 kW,CU: 0.00 kW,10
+8,P2M_DTmin_10/Process/O5,Unit Operation,Process,Heat Exchange,0,0.00 kW,1287.59 kW,0.00 kW,245.00 degC,245.00 degC,HU: 0.00 kW,CU: 1287.59 kW,10
+9,P2M_DTmin_10/Process/O6,Unit Operation,Process,Heat Exchange,0,0.12 kW,0.00 kW,0.00 kW,44.92 degC,44.92 degC,HU: 0.12 kW,CU: 0.00 kW,10
